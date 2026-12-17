@@ -405,6 +405,13 @@ body.legal-open main > :not(.legal-sec.show) { display: none; }
 .brand img.brand-icon { height: 46px; width: auto; }
 @media (max-width: 700px) { .brand img.brand-icon { height: 40px; } .brand img:not(.brand-icon) { height: 42px; } }
 
+/* Hoftafel bei Über uns, Produktkacheln über die volle Breite */
+.about { align-items: center; }
+.products-grid { grid-template-columns: 1fr; }
+.products-grid .products { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 900px) { .products-grid .products { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 480px) { .products-grid .products { grid-template-columns: 1fr; } }
+
   </style>
 </head>
 <body>
@@ -456,11 +463,12 @@ body.legal-open main > :not(.legal-sec.show) { display: none; }
   </div>
 
   <section id="ueber-uns">
-    <div class="wrap about">
+    <div class="wrap split about">
       <div>
         <h2>Über uns</h2>
         <p class="lead">Seit Generationen führt die Familie Wiesmann den Hof als Viehzucht- und Ackerbaubetrieb. 2014 hat Claus übernommen und den Betrieb ab 2018 auf biologische Landwirtschaft umgestellt. Seit 2022 setzt er verstärkt auf Direktvermarktung und hat das Sortiment laufend erweitert.</p>
       </div>
+      <img class="tafel" src="img/hoftafel.webp" alt="Unsere Hoftafel mit allen Produkten: Obst, Gemüse, Liköre, Schnäpse, Traubensaft, Weine, Produkte vom Freilandschwein und Eingelegtes">
     </div>
   </section>
 
@@ -469,7 +477,6 @@ body.legal-open main > :not(.legal-sec.show) { display: none; }
       <h2>Unsere Produkte</h2>
       <p class="lead">Regionale und saisonale Bio-Produkte, direkt vom Hof.</p>
       <div class="products-grid">
-        <img loading="lazy" class="tafel" src="img/hoftafel.webp" alt="Unsere Hoftafel mit allen Produkten: Obst, Gemüse, Liköre, Schnäpse, Traubensaft, Weine, Produkte vom Freilandschwein und Eingelegtes">
         <!-- Produktliste: hier einfach Einträge ergänzen, ändern oder löschen -->
         <ul class="products">
           <li class="veg"><img loading="lazy" class="cat-img" src="img/kategorien/gemuese.webp" alt=""><div><h3>Obst und Gemüse</h3><p>Was gerade am Feld und im Garten reif ist.</p></div></li>
