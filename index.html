@@ -400,6 +400,11 @@ body.legal-open main > :not(.legal-sec.show) { display: none; }
 .hero.single .slide-btn, .hero.single .slide-dots { display: none; }
 @media (max-width: 700px) { .slide-btn { width: 36px; height: 36px; line-height: 36px; font-size: .95rem; top: 30%; } .slide-btn.prev { left: .5rem; } .slide-btn.next { right: .5rem; } }
 
+/* Schweinderl-Icon neben dem Logo */
+.brand { gap: .5rem; }
+.brand img.brand-icon { height: 46px; width: auto; }
+@media (max-width: 700px) { .brand img.brand-icon { height: 40px; } .brand img:not(.brand-icon) { height: 42px; } }
+
   </style>
 </head>
 <body>
@@ -407,6 +412,7 @@ body.legal-open main > :not(.legal-sec.show) { display: none; }
 <header class="site-header">
   <div class="wrap">
     <a href="#top" class="brand">
+      <img class="brand-icon" src="img/icon-schwein.webp" alt="" width="56" height="50">
       <img src="img/logo.webp" alt="Ab Hof Wiesmann" width="136" height="48">
     </a>
     <nav class="nav" aria-label="Hauptnavigation">
